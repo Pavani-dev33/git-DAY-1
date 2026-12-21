@@ -1,0 +1,6 @@
+git is a version control
+
+git init - it initialize the local repo that tracks the changes --.git
+git status - it will tell you the present status
+git add - it will add the all file into the staging area 
+git status - tracked
