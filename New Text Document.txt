@@ -4,3 +4,7 @@ git init - it initialize the local repo that tracks the changes --.git
 git status - it will tell you the present status
 git add - it will add the all file into the staging area 
 git status - tracked
+git commit -m 'msg' - it will create the unique id and also it passed the message
+git branch -m main - it will change the branch name
+git remote add origin https://github.com/Pavani-dev33/git-DAY-1.git
+git push -u original main - it will push the code from staging area to remote repo
